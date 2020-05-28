@@ -1,1 +1,2 @@
-Welcome to the RailsCatch wiki!
+# 概要  
+Ruby on Railsの勉強メモとして利用する。学んだことをこのWikiにまとめていく予定。
