@@ -209,6 +209,10 @@ https://www.gitignore.io/api/rails
     git commit -m "initial commit"
 <br>
 
+次は[開発準備(1)](https://github.com/taserbeat/RailsCatch/wiki/%E9%96%8B%E7%99%BA%E6%BA%96%E5%82%99(1))
+
+<br>
+
 # 参考文献
 
 [1]
