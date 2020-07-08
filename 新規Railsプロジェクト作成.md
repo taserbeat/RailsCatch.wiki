@@ -80,7 +80,13 @@ skip-bundleオプションでRailsプロジェクト作成時にbundle install�
 インストールしたいgemをGemfileに追記する。  
 ここでは、dotenv-railsという環境変数の定数化を行うことができるGemをインストールするのでGemfileの末尾に以下を追記する。  
 
-gem 'dotenv-rails'
+    gem 'dotenv-rails'
+<br>
+
+さらに、Rubyのコーディングサポートを行うGemも必要であればGemfileに追記する。  
+
+    gem 'solargraph'
+    gem 'rubocop'
 <br><br>
 
 下記コマンドでGemfileにリストアップしたgemをインストールする。  
